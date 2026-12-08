@@ -344,7 +344,7 @@ window.addEventListener('keydown', (e) => {
 // Copy Email
 const copyBtn = document.getElementById('copyEmailBtn');
 copyBtn.addEventListener('click', () => {
-  navigator.clipboard.writeText('modimayank630@gmail.com');
+  navigator.clipboard.writeText('mayank.sahu8909@gmail.com');
   copyBtn.textContent = 'Copied!';
   setTimeout(() => {
     copyBtn.textContent = 'Copy Email';
